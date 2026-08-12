@@ -1,0 +1,42 @@
+# Dart and Flutter tooling
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+
+# Android/Gradle local state and machine-specific configuration
+android/.gradle/
+android/local.properties
+android/key.properties
+android/app/*.keystore
+android/app/*.jks
+android/app/build/
+
+# IDE and operating-system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local app data and generated exports
+*.db
+*.db-shm
+*.db-wal
+*.apk
+*.aab
+*.pdf
+
+# Environment and signing secrets
+.env
+.env.*
+!*.env.example
+*.pem
+*.p12
+*.pfx
+
+# Internal implementation plans and design notes
+docs/superpowers/
